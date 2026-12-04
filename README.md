@@ -6,7 +6,7 @@
 
 **[▶ Live demo](https://OhYeahJay.github.io/table-kit/)**
 
-![table-kit](docs/table-light.png)
+<p align="center"><img src="docs/table-kit-hero.png" alt="table-kit" width="640"></p>
 
 ## What's inside
 
@@ -33,7 +33,7 @@
 
 ```tsx
 const columns: Column<Invoice>[] = [
-  { id: "amount", header: "Amount", sortValue: (r) => r.amount, cell: (r) => money(r.amount) },
+  { id: "price", header: "Price", sortValue: (r) => r.price, cell: (r) => money(r.price) },
   { id: "status", header: "Status", cell: (r) => <StatusBadge tone="success" label="Paid" /> },
 ]
 
