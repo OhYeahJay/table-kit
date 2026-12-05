@@ -7,8 +7,8 @@ We just open-sourced table-kit: data tables for billing, inventory and membershi
 → Column show/hide, loading and empty states
 → Light + dark, React 19 + Tailwind v4, MIT
 
-Live demo: https://OhYeahJay.github.io/table-kit/
-Repo: https://github.com/OhYeahJay/table-kit
+Live demo: https://abstractunit.github.io/table-kit/
+Repo: https://github.com/abstractunit/table-kit
 
 #react #tailwindcss #opensource #datatable
 

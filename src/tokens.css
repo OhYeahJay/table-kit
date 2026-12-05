@@ -55,7 +55,7 @@
 /* ═══════════════════════════════════════════════════════════════════════════
    DESIGN TOKENS — modern SaaS
    Neutral surfaces, hairline borders, one accent. The accent (--primary and
-   friends) is can be overridden at runtime to re-brand every component
+   friends) can be overridden at runtime to re-brand every component
    without any per-component work. Semantic colours (success, warning,
    danger, info) stay fixed.
    ═══════════════════════════════════════════════════════════════════════════ */

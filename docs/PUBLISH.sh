@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# FIRST PUBLICATION ONLY. It starts a fresh history, so do NOT run it for a repository that is already public (see the update instructions instead).
 # Run from inside the table-kit folder:
 #   bash docs/PUBLISH.sh <github-username> "<Public Name>" "<public email>"
 set -e
